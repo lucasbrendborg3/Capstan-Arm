@@ -17,7 +17,7 @@ source /opt/ros/jazzy/setup.bash
 
 source /home/arm/RPI-Code/dev_ws/install/setup.bash
 
-export ROS_DOMAIN_ID=23
+export ROS_DOMAIN_ID=42
 
 
 source /home/arm/RPI-Code/dev_ws/install/setup.bash
